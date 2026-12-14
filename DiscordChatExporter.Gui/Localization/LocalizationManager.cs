@@ -147,9 +147,6 @@ public partial class LocalizationManager
     public string CancelButton => Get();
 
     // ---- Dialog messages ----
-
-    public string UkraineSupportTitle => Get();
-    public string UkraineSupportMessage => Get();
     public string LearnMoreButton => Get();
     public string UnstableBuildTitle => Get();
     public string UnstableBuildMessage => Get();
